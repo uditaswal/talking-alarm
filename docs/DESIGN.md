@@ -6,7 +6,7 @@ Personal, sideloaded app. English only. Built to be extended later.
 
 ## Devices and stack
 
-- Realme 6 and Redmi Note 10 Pro Max. `minSdk 26`, target and compile SDK 36.
+- Realme 6 and Redmi Note 10 Pro Max. `minSdk 26`, `targetSdk 36`, compile SDK 37.1.
 - Kotlin, Jetpack Compose, Material 3.
 - `AlarmManager.setAlarmClock()` for alarms and reminders (exact, not throttled in idle).
 - Foreground service plus full-screen activity for ringing.
