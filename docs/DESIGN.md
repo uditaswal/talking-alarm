@@ -12,7 +12,7 @@ Personal, sideloaded app. English only. Built to be extended later.
 - Foreground service plus full-screen activity for ringing.
 - Android `TextToSpeech`; `MediaPlayer` for tunes, device ringtones and beeps.
 - Room for alarms, DataStore for settings.
-- Built on GitHub Actions. No local builds.
+- Built on GitHub Actions; `scripts/build-local.sh` is the fallback.
 
 ## Look
 

@@ -34,7 +34,7 @@ ring() { # seconds
 
 case "${1:-}" in
 install)
-    adb install -r "${2:?path to apk}"
+    adb install -r -d "${2:?path to apk}"
     ;;
 list)
     adb logcat -c
